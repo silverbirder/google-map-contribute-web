@@ -1,7 +1,5 @@
 import { ImageResponse } from "next/og";
 
-export const runtime = "edge";
-
 export const alt = "クチコミ仲間 - 共通の場所でクチコミした仲間を探す";
 export const size = {
   width: 1200,
