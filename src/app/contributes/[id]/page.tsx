@@ -20,11 +20,10 @@ import {
   AlertDialogFooter,
 } from "~/components/ui/alert-dialog";
 
-type Props = {
-  params: { id: string };
-};
+import { useParams } from "next/navigation";
 
-export default function Page({ params: { id } }: Props) {
+export default function Page() {
+  const { id } = useParams<{ id: string }>();
   const contributorId = id;
   const {
     data: contributorData,
